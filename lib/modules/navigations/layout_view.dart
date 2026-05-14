@@ -1,13 +1,12 @@
 import 'package:flutter/material.dart';
-import 'package:movies/modules/navigations/explore/explore_tab.dart';
-import 'package:movies/modules/navigations/profile/profile_tab.dart';
-import 'package:movies/modules/navigations/profile/update_screen.dart';
-import 'home/home_tab.dart';
-import 'search/search_tab.dart';
-
+import 'profile/profile_tab.dart';
+import 'Practice/practice_tap.dart';
+import 'avatar/avatar_tab.dart';
+import 'camera/camera_tap.dart';
+import 'home/home_screen.dart';
 
 class LayoutView extends StatefulWidget {
-   LayoutView({super.key});
+  const LayoutView({super.key});
 
   @override
   State<LayoutView> createState() => _LayoutViewState();
@@ -17,32 +16,60 @@ class _LayoutViewState extends State<LayoutView> {
   int currentIndex = 0;
 
   final List<Widget> tabs = [
-    const HomeTab(),
-    const SearchScreen(),
-    const ExploreTab(),
-    const ProfileTab()
+    const HomeScreen(),
+    const CameraTap(),
+    const AvatarTap(),
+    const PracticeTap(),
+    const ProfileTab(),
   ];
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.black,
+      backgroundColor: Colors.white,
       resizeToAvoidBottomInset: false,
       body: tabs[currentIndex],
       bottomNavigationBar: BottomNavigationBar(
-        backgroundColor: const Color(0xff1A1A1A),
+        backgroundColor: Colors.white,
         type: BottomNavigationBarType.fixed,
         currentIndex: currentIndex,
-        selectedItemColor: const Color(0xffF6BD0E),
-        unselectedItemColor: Colors.grey[400],
-        showSelectedLabels: false,
-        showUnselectedLabels: false,
+        selectedItemColor: const Color(0xff1d0ed3),
+        unselectedItemColor: Colors.grey[500],
+        showSelectedLabels: true,
+        showUnselectedLabels: true,
+        selectedLabelStyle: const TextStyle(
+          fontSize: 11,
+          fontWeight: FontWeight.bold,
+        ),
+        unselectedLabelStyle: const TextStyle(fontSize: 11),
+        elevation: 12,
         onTap: (index) => setState(() => currentIndex = index),
         items: const [
-          BottomNavigationBarItem(icon: Icon(Icons.home, size: 28), label: ""),
-          BottomNavigationBarItem(icon: Icon(Icons.search, size: 28), label: ""),
-          BottomNavigationBarItem(icon: Icon(Icons.explore, size: 28), label: ""),
-          BottomNavigationBarItem(icon: Icon(Icons.person, size: 28), label: ""),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.home_outlined, size: 26),
+            activeIcon: Icon(Icons.home, size: 26),
+            label: "Home",
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.camera_alt_outlined, size: 26),
+            activeIcon: Icon(Icons.camera_alt, size: 26),
+            label: "Camera",
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.sign_language_outlined, size: 26),
+            activeIcon: Icon(Icons.sign_language, size: 26),
+            label: "Avatar",
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.menu_book_outlined, size: 26),
+            activeIcon: Icon(Icons.menu_book, size: 26),
+            label: "Practice",
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.person_outline, size: 26),
+            activeIcon: Icon(Icons.person, size: 26),
+            label: "Profile",
+          ),
         ],
       ),
     );

@@ -41,50 +41,48 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyAwPfu_ktAvQpUhbdKPQn7aQJCqyE-x3T0',
-    appId: '1:268782084241:web:cdf035481fc353b0545f30',
-    messagingSenderId: '268782084241',
-    projectId: 'moviesapp-c5a1f',
-    authDomain: 'moviesapp-c5a1f.firebaseapp.com',
-    storageBucket: 'moviesapp-c5a1f.firebasestorage.app',
-    measurementId: 'G-J0PNK695HH',
+    apiKey: 'AIzaSyDAm6_IpGJvHTdycqOdJbYttwkMh77ntaE',
+    appId: '1:354735679795:web:31551c32b161e4e2bc3646',
+    messagingSenderId: '354735679795',
+    projectId: 'transign-398bf',
+    authDomain: 'transign-398bf.firebaseapp.com',
+    storageBucket: 'transign-398bf.firebasestorage.app',
+    measurementId: 'G-P1ZQ0MZHS9',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDPng8-NdBXQrhvB1_scHvVUeo5ThyNbuQ',
-    appId: '1:920747382677:android:53bb074a7be330d43a089c',
-    messagingSenderId: '920747382677',
-    projectId: 'movieapp-20dbf',
-    storageBucket: 'movieapp-20dbf.firebasestorage.app',
+    apiKey: 'AIzaSyCpo4MlyNvpua6hhgknZANdPoa1aAbi6YI',
+    appId: '1:354735679795:android:c918366b7fe486cdbc3646',
+    messagingSenderId: '354735679795',
+    projectId: 'transign-398bf',
+    storageBucket: 'transign-398bf.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyCHGBQ_cHlIojSROnf53-oCAsnKZojpd9I',
-    appId: '1:920747382677:ios:344a295d9fc2cf7d3a089c',
-    messagingSenderId: '920747382677',
-    projectId: 'movieapp-20dbf',
-    storageBucket: 'movieapp-20dbf.firebasestorage.app',
-    androidClientId: '920747382677-pjbu1cg486vn2n9ujjj6et0mgtsarhmo.apps.googleusercontent.com',
-    iosClientId: '920747382677-u1ea59ge1f9ajea15rj3jf2dr2qf88a1.apps.googleusercontent.com',
+    apiKey: 'AIzaSyB0h5eMGNcEVNFAW2lI_lBqIRMBnHdLTbY',
+    appId: '1:354735679795:ios:97da5e16fddada0dbc3646',
+    messagingSenderId: '354735679795',
+    projectId: 'transign-398bf',
+    storageBucket: 'transign-398bf.firebasestorage.app',
     iosBundleId: 'com.example.movies',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyDPs1WEN4M7dzun3v8F5ic7qlGpkH74iRw',
-    appId: '1:268782084241:ios:3c34ebd4fd3f1245545f30',
-    messagingSenderId: '268782084241',
-    projectId: 'moviesapp-c5a1f',
-    storageBucket: 'moviesapp-c5a1f.firebasestorage.app',
+    apiKey: 'AIzaSyB0h5eMGNcEVNFAW2lI_lBqIRMBnHdLTbY',
+    appId: '1:354735679795:ios:97da5e16fddada0dbc3646',
+    messagingSenderId: '354735679795',
+    projectId: 'transign-398bf',
+    storageBucket: 'transign-398bf.firebasestorage.app',
     iosBundleId: 'com.example.movies',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyAwPfu_ktAvQpUhbdKPQn7aQJCqyE-x3T0',
-    appId: '1:268782084241:web:03822dfe2c6e789f545f30',
-    messagingSenderId: '268782084241',
-    projectId: 'moviesapp-c5a1f',
-    authDomain: 'moviesapp-c5a1f.firebaseapp.com',
-    storageBucket: 'moviesapp-c5a1f.firebasestorage.app',
-    measurementId: 'G-3CN7VQHDLM',
+    apiKey: 'AIzaSyDAm6_IpGJvHTdycqOdJbYttwkMh77ntaE',
+    appId: '1:354735679795:web:4b1b9bdbd01fdfb3bc3646',
+    messagingSenderId: '354735679795',
+    projectId: 'transign-398bf',
+    authDomain: 'transign-398bf.firebaseapp.com',
+    storageBucket: 'transign-398bf.firebasestorage.app',
+    measurementId: 'G-VB3D1QSVLD',
   );
 }

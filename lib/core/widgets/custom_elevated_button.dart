@@ -54,7 +54,7 @@ class CustomElevatedButton extends StatelessWidget {
             bottonText ?? "",
             textAlign: TextAlign.center,
             style: theme.textTheme.titleLarge?.copyWith(
-              color: textColor ?? ColorPallete.colorBlack,
+              color: textColor ?? ColorPallete.bacgroundTextfelid,
               fontWeight: FontWeight.w600,
               fontFamily: fontType ?? "Inter",
             ),

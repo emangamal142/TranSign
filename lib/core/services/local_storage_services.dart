@@ -3,7 +3,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 abstract class LocalStorageServices {
   static late SharedPreferences _preferences;
 
-  static init() async{
+  static Future<void> init() async{
     _preferences = await SharedPreferences.getInstance();
   }
 

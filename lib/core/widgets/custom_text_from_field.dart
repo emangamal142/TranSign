@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bounceable/flutter_bounceable.dart';
 
-import '../gen/assets.gen.dart';
 import '../theme/color_pallete.dart';
 
 class CustomTextFromField extends StatefulWidget {
@@ -31,7 +30,7 @@ class _CustomTextFromFieldState extends State<CustomTextFromField> {
   Widget build(BuildContext context) {
     return TextFormField(
       style: TextStyle(
-        color: ColorPallete.generalTextColor,
+        color: ColorPallete.bordarColor,
       ),
       controller: widget.controller,
       cursorColor: ColorPallete.bordarColor,
@@ -39,10 +38,10 @@ class _CustomTextFromFieldState extends State<CustomTextFromField> {
       obscureText: widget.isPassword ? _isPasswordVisibl : false,
       decoration: InputDecoration(
         filled: true,
-        fillColor: ColorPallete.bordarColor,
+        fillColor: ColorPallete.bacgroundTextfelid,
         hintText: widget.hintText,
         hintStyle: TextStyle(
-          color: Color(0xFFFFFFFF),
+          color: Color(0xFF656161),
           fontSize: 16,
           fontWeight: FontWeight.w500,
         ),
@@ -74,7 +73,7 @@ class _CustomTextFromFieldState extends State<CustomTextFromField> {
                   _isPasswordVisibl
                       ? Icons.visibility_rounded
                       : Icons.visibility_off_rounded,
-                  color: Color(0xFFFFFFFF),
+                  color: Color(0xFF656161),
                 ),
               )
             : null,

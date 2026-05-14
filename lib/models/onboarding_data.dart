@@ -1,6 +1,4 @@
 import 'package:flutter/material.dart';
-import '../core/gen/assets.gen.dart';
-import '../core/theme/color_pallete.dart';
 
 class OnboardingData {
   final String image;
@@ -17,64 +15,64 @@ class OnboardingData {
 }
 
 List<OnboardingData> onboardingData = [
+  // OnboardingData(
+  //   image: "assets/images/page_1_onB.png",
+  //   title: "Find Your Next\nFavorite Movie Here",
+  //   description:
+  //       "Get access to a huge library of movies\nto suit all tastes. You will surely like it.",
+  //   gradientColors: [
+  //     ColorPallete.colorBlack,
+  //     ColorPallete.colorBlack.withValues(alpha: 0.9),
+  //     ColorPallete.colorBlack.withValues(alpha: 0.5),
+  //     ColorPallete.colorBlack.withValues(alpha: 0.0),
+  //   ],
+  // ),
   OnboardingData(
-    image: Assets.images.onBoarding1.path,
-    title: "Find Your Next\nFavorite Movie Here",
+    image: "assets/images/page_1_onB.png",
+    title: "Understand Sign Language Easily",
     description:
-        "Get access to a huge library of movies\nto suit all tastes. You will surely like it.",
+        "Learn how to understand sign language\nthrough simple tools and real-time\ntranslation.",
     gradientColors: [
-      ColorPallete.colorBlack,
-      ColorPallete.colorBlack.withValues(alpha: 0.9),
-      ColorPallete.colorBlack.withValues(alpha: 0.5),
-      ColorPallete.colorBlack.withValues(alpha: 0.0),
+      // ColorPallete.colorGradientDarkBlue,
+      // ColorPallete.colorGradientDarkBlue.withValues(alpha: 0.0),
     ],
   ),
   OnboardingData(
-    image: Assets.images.onBoarding2.path,
-    title: "Discover Movies",
+    image: "assets/images/page_2_onB.png",
+    title: "Communicate Without Barriers",
     description:
-        "Explore a vast collection of movies in all\nqualities and genres. Find your next\nfavorite film with ease.",
+        "Break communication barriers and\nconnect with people using sign language\neffortlessly.",
     gradientColors: [
-      ColorPallete.colorGradientDarkBlue,
-      ColorPallete.colorGradientDarkBlue.withValues(alpha: 0.0),
+      // ColorPallete.colorGradientDarkRed,
+      // ColorPallete.colorGradientDarkRed.withValues(alpha: 0.0),
     ],
   ),
   OnboardingData(
-    image: Assets.images.onBoarding3.path,
-    title: "Explore All Genres",
+    image: "assets/images/page_3_onB.png",
+    title: "Real-Time Translation",
     description:
-        "Discover movies from every genre, in all\navailable qualities. Find something new\nand exciting to watch every day.",
+        "Convert speech into sign language\ninstantly and make conversations\nsmoother than ever.",
     gradientColors: [
-      ColorPallete.colorGradientDarkRed,
-      ColorPallete.colorGradientDarkRed.withValues(alpha: 0.0),
+      // ColorPallete.colorGradientDarkPurple,
+      // ColorPallete.colorGradientDarkPurple.withValues(alpha: 0.0),
     ],
   ),
   OnboardingData(
-    image: Assets.images.onBoarding4.path,
-    title: "Create Watchlists",
+    image: "assets/images/page_4_onB.png",
+    title: "Learn and Practice",
     description:
-        "Save movies to your watchlist to keep\ntrack of what you want to watch next.\nEnjoy films in various qualities and\ngenres.",
+        "Improve your sign language skills\nthrough practice and interactive\nfeatures.",
     gradientColors: [
-      ColorPallete.colorGradientDarkPurple,
-      ColorPallete.colorGradientDarkPurple.withValues(alpha: 0.0),
+      // ColorPallete.colorGradientDeepRed,
+      // ColorPallete.colorGradientDeepRed.withValues(alpha: 0.0),
     ],
   ),
   OnboardingData(
-    image: Assets.images.onBoarding5.path,
-    title: "Rate, Review, and Learn",
-    description:
-        "Share your thoughts on the movies\nyou've watched. Dive deep into film\ndetails and help others discover great\nmovies with your reviews.",
+    image: "assets/images/page_5_onB.png",
+    title: "Start Your Journey Now",
     gradientColors: [
-      ColorPallete.colorGradientDeepRed,
-      ColorPallete.colorGradientDeepRed.withValues(alpha: 0.0),
-    ],
-  ),
-  OnboardingData(
-    image: Assets.images.onBoarding6.path,
-    title: "Start Watching Now",
-    gradientColors: [
-      ColorPallete.colorGradientDarkGrey,
-      ColorPallete.colorGradientDarkGrey.withValues(alpha: 0.0),
+      // ColorPallete.colorGradientDarkGrey,
+      // ColorPallete.colorGradientDarkGrey.withValues(alpha: 0.0),
     ],
   ),
 ];

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:movies/core/widgets/custom_elevated_button.dart';
-import 'package:movies/models/onboarding_data.dart';
+import 'package:transign/core/widgets/custom_elevated_button.dart';
+import 'package:transign/models/onboarding_data.dart';
 
 
 class OnboardingFirstpage extends StatelessWidget {

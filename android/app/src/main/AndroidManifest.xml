@@ -1,5 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-
+ <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
     <queries>
         <intent>
             <action android:name="android.intent.action.VIEW" />
@@ -14,9 +15,10 @@
             <data android:mimeType="text/plain"/>
         </intent>
     </queries>
-
+<uses-permission android:name="android.permission.RECORD_AUDIO"/>
+<uses-permission android:name="android.permission.CAMERA"/>
     <application
-        android:label="movies"
+        android:label="TranSign"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:movies/core/theme/color_pallete.dart';
-import 'package:movies/core/widgets/custom_elevated_button.dart';
-import 'package:movies/core/widgets/custom_outlined_button_widget.dart';
-import 'package:movies/models/onboarding_data.dart';
+import 'package:transign/core/theme/color_pallete.dart';
+import 'package:transign/core/widgets/custom_elevated_button.dart';
+import 'package:transign/core/widgets/custom_outlined_button_widget.dart';
+import 'package:transign/models/onboarding_data.dart';
 
 class OnboardingPage extends StatelessWidget {
   final OnboardingData onboardingData;
@@ -28,7 +28,7 @@ class OnboardingPage extends StatelessWidget {
         Align(
           alignment: Alignment.topCenter,
           child: Container(
-            height: screenHeight * 0.75,
+            height: screenHeight * 0.72,
             decoration: BoxDecoration(
               image: DecorationImage(
                 image: AssetImage(onboardingData.image),
@@ -38,11 +38,11 @@ class OnboardingPage extends StatelessWidget {
             child: Container(
               decoration: BoxDecoration(
                 gradient: LinearGradient(
-                  colors: onboardingData.gradientColors,
-                  begin: Alignment.bottomCenter,
-                  end: Alignment.topCenter,
-                  stops: const [0.0, 0.9],
-                ),
+  begin: Alignment.bottomCenter,
+  end: Alignment.topCenter,
+  colors: [Colors.black, Colors.transparent], // ضيف ألوان هنا
+  stops: [0.0, 0.9], 
+),
               ),
             ),
           ),

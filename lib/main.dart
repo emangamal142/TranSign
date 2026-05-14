@@ -1,3 +1,5 @@
+import 'package:firebase_auth/firebase_auth.dart';
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_easyloading/flutter_easyloading.dart';
 import 'package:toastification/toastification.dart';
@@ -7,14 +9,14 @@ import 'core/services/loading_service.dart';
 import 'core/theme/theme_manager.dart';
 import 'core/services/local_storage_keys.dart';
 import 'core/services/local_storage_services.dart';
-import 'package:firebase_core/firebase_core.dart';
 import 'firebase_options.dart';
-// //Remove this
-// import 'modules/movie_details/movie_details_screen.dart';
 
+// ── Global theme notifier ──
+final ValueNotifier<ThemeMode> themeNotifier = ValueNotifier(ThemeMode.light);
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+
   await Firebase.initializeApp(
     options: DefaultFirebaseOptions.currentPlatform,
   );
@@ -23,29 +25,46 @@ Future<void> main() async {
   var isFirstTime =
       LocalStorageServices.getBool(LocalStorageKeys.firstTime) ?? true;
 
-  runApp(MyApp(isFirstTime: isFirstTime));
+  // جيب الـ theme المحفوظ
+  final isDark = LocalStorageServices.getBool('isDarkMode') ?? false;
+  themeNotifier.value = isDark ? ThemeMode.dark : ThemeMode.light;
+
+  final user = FirebaseAuth.instance.currentUser;
+  String initialRoute;
+  if (user != null) {
+    initialRoute = PageRouteName.layoutView;
+  } else if (isFirstTime) {
+    initialRoute = PageRouteName.onboardingScreen;
+  } else {
+    initialRoute = PageRouteName.singIn;
+  }
+
+  runApp(MyApp(initialRoute: initialRoute));
   configloading();
 }
 
 class MyApp extends StatelessWidget {
-  final bool isFirstTime;
-  const MyApp({super.key, required this.isFirstTime});
+  final String initialRoute;
+  const MyApp({super.key, required this.initialRoute});
 
-///
   @override
   Widget build(BuildContext context) {
-    return ToastificationWrapper(
-      child: MaterialApp(
-        title: 'Flutter Demo',
-        themeMode: ThemeMode.light,
-        theme: ThemeManager.getLightTheme(),
-        darkTheme: ThemeManager.getDarkTheme(),
-        initialRoute: isFirstTime ? PageRouteName.onboardingScreen : PageRouteName.singIn,
-        onGenerateRoute: AppRouters.onGenerateRoute,
-        // home: MovieDetails(),
-        debugShowCheckedModeBanner: false,
-        builder: EasyLoading.init(),
-      ),
+    return ValueListenableBuilder<ThemeMode>(
+      valueListenable: themeNotifier,
+      builder: (context, mode, _) {
+        return ToastificationWrapper(
+          child: MaterialApp(
+            title: 'TranSign',
+            themeMode: mode,
+            theme: ThemeManager.getLightTheme(),
+            darkTheme: ThemeManager.getDarkTheme(),
+            initialRoute: initialRoute,
+            onGenerateRoute: AppRouters.onGenerateRoute,
+            debugShowCheckedModeBanner: false,
+            builder: EasyLoading.init(),
+          ),
+        );
+      },
     );
   }
 }
